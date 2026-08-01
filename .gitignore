@@ -14,12 +14,8 @@ __pycache__/
 # macOS
 .DS_Store
 
-# Models
-models/*.keras
-models/*.h5
-
 # VS Code
 .vscode/
 
 # Logs
-*.log
+*.log   
